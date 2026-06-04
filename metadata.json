@@ -1,0 +1,6 @@
+{
+  "name": "Karka English",
+  "description": "Engaging English learning app for Tamil speakers featuring interactive quizzes, grammar lessons, games, streaks, rewards, and AI-driven pronunciation feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
